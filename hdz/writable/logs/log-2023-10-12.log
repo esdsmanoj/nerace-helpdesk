@@ -1,0 +1,39 @@
+CRITICAL - 2023-10-12 01:25:07 --> foreach() argument must be of type array|object, null given
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Staff.php(359): CodeIgniter\Debug\Exceptions->errorHandler(2, 'foreach() argum...', 'C:\\xampp\\htdocs...', 359)
+#1 C:\xampp\htdocs\support\hdz\app\Libraries\Tickets.php(618): App\Libraries\Staff->getDepartments()
+#2 C:\xampp\htdocs\support\hdz\app\Controllers\Staff\Tickets.php(64): App\Libraries\Tickets->staffTickets('main')
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Staff\Tickets->manage('main')
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Staff\Tickets))
+#5 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2023-10-12 01:25:10 --> foreach() argument must be of type array|object, null given
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Staff.php(359): CodeIgniter\Debug\Exceptions->errorHandler(2, 'foreach() argum...', 'C:\\xampp\\htdocs...', 359)
+#1 C:\xampp\htdocs\support\hdz\app\Libraries\Tickets.php(618): App\Libraries\Staff->getDepartments()
+#2 C:\xampp\htdocs\support\hdz\app\Controllers\Staff\Tickets.php(64): App\Libraries\Tickets->staffTickets('main')
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Staff\Tickets->manage('main')
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Staff\Tickets))
+#5 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2023-10-12 01:37:43 --> Email: sendWithMail throwed mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set()
+ERROR - 2023-10-12 01:37:43 --> Error sending email to ishwar.bendre@esds.co.in
+CRITICAL - 2023-10-12 02:16:14 --> Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\support\hdz\app\Config\Events.php:35)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'Cannot modify h...', 'C:\\xampp\\htdocs...', 21)
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(21): header('Access-Control-...')
+#2 C:\xampp\htdocs\support\hdz\framework\Router\Router.php(562): include_once('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\support\hdz\framework\Router\Router.php(170): CodeIgniter\Router\Router->autoRoute('api/tickets/cre...')
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(816): CodeIgniter\Router\Router->handle('api/tickets/cre...')
+#5 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(385): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+#6 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-10-12 02:16:14 --> Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\support\hdz\app\Config\Events.php:35) in C:\xampp\htdocs\support\hdz\framework\Debug\Exceptions.php:137
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'Cannot modify h...', 'C:\\xampp\\htdocs...', 137)
+#1 C:\xampp\htdocs\support\hdz\framework\Debug\Exceptions.php(137): header('HTTP/1.1 500 In...', true, 500)
+#2 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(ErrorException))
+#3 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}

@@ -1,0 +1,46 @@
+CRITICAL - 2023-11-24 06:55:05 --> The action you requested is not allowed.
+#0 /var/www/html/support/hdz/framework/Security/Security.php(231): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 /var/www/html/support/hdz/framework/Filters/CSRF.php(57): CodeIgniter\Security\Security->verify()
+#2 /var/www/html/support/hdz/framework/Filters/Filters.php(181): CodeIgniter\Filters\CSRF->before()
+#3 /var/www/html/support/hdz/framework/CodeIgniter.php(403): CodeIgniter\Filters\Filters->run()
+#4 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#5 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-11-24 06:57:01 --> The action you requested is not allowed.
+#0 /var/www/html/support/hdz/framework/Security/Security.php(231): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 /var/www/html/support/hdz/framework/Filters/CSRF.php(57): CodeIgniter\Security\Security->verify()
+#2 /var/www/html/support/hdz/framework/Filters/Filters.php(181): CodeIgniter\Filters\CSRF->before()
+#3 /var/www/html/support/hdz/framework/CodeIgniter.php(403): CodeIgniter\Filters\Filters->run()
+#4 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#5 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-11-24 07:02:03 --> Call to undefined method CodeIgniter\HTTP\IncomingRequest::get()
+#0 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Staff\Auth->login()
+#1 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#2 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#3 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-11-24 07:02:07 --> Call to undefined method CodeIgniter\HTTP\IncomingRequest::get()
+#0 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Staff\Auth->login()
+#1 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#2 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#3 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-11-24 07:02:09 --> Call to undefined method CodeIgniter\HTTP\IncomingRequest::get()
+#0 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Staff\Auth->login()
+#1 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#2 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#3 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-11-24 07:02:15 --> Call to undefined method CodeIgniter\HTTP\IncomingRequest::get()
+#0 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Staff\Auth->login()
+#1 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#2 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#3 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-11-24 07:02:25 --> Call to undefined method CodeIgniter\HTTP\IncomingRequest::get()
+#0 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Staff\Auth->login()
+#1 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#2 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#3 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#4 {main}

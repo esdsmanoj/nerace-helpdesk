@@ -1,0 +1,217 @@
+ERROR - 2023-09-25 05:09:08 --> Email: sendWithMail throwed mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set()
+ERROR - 2023-09-25 05:09:08 --> Error sending email to ishwar.bendre@esds.co.in
+CRITICAL - 2023-09-25 06:32:51 --> Object of class stdClass could not be converted to string
+#0 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-09-25 06:45:21 --> Call to undefined method App\Controllers\Api\Tickets::statusName()
+#0 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#4 {main}
+ERROR - 2023-09-25 22:34:08 --> mysqli_sql_exception: Unknown column 'hdz_users.fullname' in 'field list' in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT `hdz_tic...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `hdz_tic...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `hdz_tic...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT `hdz_tic...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(583): CodeIgniter\Model->doFindAll(15, 0)
+#6 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1144): CodeIgniter\BaseModel->findAll(15, 0)
+#7 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(157): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#10 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-09-25 22:34:24 --> mysqli_sql_exception: Unknown column 'hdz_users.fullname' in 'field list' in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT `hdz_tic...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `hdz_tic...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `hdz_tic...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT `hdz_tic...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(583): CodeIgniter\Model->doFindAll(15, 0)
+#6 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1144): CodeIgniter\BaseModel->findAll(15, 0)
+#7 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(157): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#10 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-09-25 22:43:29 --> mysqli_sql_exception: Unknown column 'staus' in 'field list' in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT count(st...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT count(st...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT count(st...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT count(st...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(583): CodeIgniter\Model->doFindAll(15, 0)
+#6 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1144): CodeIgniter\BaseModel->findAll(15, 0)
+#7 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(155): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#10 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-09-25 22:45:10 --> mysqli_sql_exception: Unknown column 'staus' in 'field list' in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT COUNT(`s...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(`s...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(`s...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(`s...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(583): CodeIgniter\Model->doFindAll(15, 0)
+#6 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1144): CodeIgniter\BaseModel->findAll(15, 0)
+#7 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(155): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#10 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-09-25 22:47:34 --> Call to a member function paginate() on int
+#0 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-09-25 22:47:49 --> Call to a member function paginate() on int
+#0 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#4 {main}
+ERROR - 2023-09-25 22:50:37 --> mysqli_sql_exception: Duplicate column name 'status' in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1966): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(570): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1140): CodeIgniter\Model->countAllResults(false)
+#6 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(157): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#7 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#11 {main}
+ERROR - 2023-09-25 22:50:42 --> mysqli_sql_exception: Duplicate column name 'status' in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1966): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(570): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1140): CodeIgniter\Model->countAllResults(false)
+#6 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(157): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#7 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#11 {main}
+ERROR - 2023-09-25 22:52:18 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as `status_count`) AS `status as status_count`
+FROM `hdz_tickets`
+GROUP BY `s...' at line 3 in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1966): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(570): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1140): CodeIgniter\Model->countAllResults(false)
+#6 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(157): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#7 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#11 {main}
+ERROR - 2023-09-25 22:52:18 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as `status_count`) AS `status as status_count`
+FROM `hdz_tickets`
+GROUP BY `s...' at line 1 in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT `status`...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `status`...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `status`...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT `status`...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(583): CodeIgniter\Model->doFindAll(15, 0)
+#6 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1144): CodeIgniter\BaseModel->findAll(15, 0)
+#7 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(157): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#10 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-09-25 23:06:30 --> Undefined variable $status_name
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(162): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 162)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-09-25 23:06:32 --> Undefined variable $status_name
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(162): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 162)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-09-25 23:11:54 --> Undefined array key 12
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(162): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 162)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2023-09-25 23:21:14 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as `allcount`) AS `status as allcount`
+FROM `hdz_tickets`
+WHERE `hdz_tickets`...' at line 1 in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT COUNT(`s...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(`s...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(`s...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(`s...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(583): CodeIgniter\Model->doFindAll(15, 0)
+#6 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1144): CodeIgniter\BaseModel->findAll(15, 0)
+#7 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(171): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#10 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-09-25 23:21:14 --> Undefined array key 0
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(172): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 172)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-09-25 23:29:55 --> syntax error, unexpected token "}"
+#0 C:\xampp\htdocs\support\hdz\framework\Router\Router.php(170): CodeIgniter\Router\Router->autoRoute('api/tickets/get...')
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(816): CodeIgniter\Router\Router->handle('api/tickets/get...')
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(385): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-09-25 23:45:22 --> Attempt to assign property "status_name" on array
+#0 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-09-25 23:55:10 --> Cannot use object of type stdClass as array
+#0 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-09-25 23:55:37 --> Cannot use object of type stdClass as array
+#0 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#4 {main}

@@ -1,0 +1,22 @@
+ERROR - 2025-07-11 14:32:52 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-11 14:32:52 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-11 15:04:46 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-11 15:04:46 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}

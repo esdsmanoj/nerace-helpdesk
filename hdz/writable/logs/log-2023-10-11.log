@@ -1,0 +1,4 @@
+ERROR - 2023-10-11 02:26:36 --> Email: sendWithMail throwed mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set()
+ERROR - 2023-10-11 02:26:36 --> Error sending email to ishwar.bendre@esds.co.in
+ERROR - 2023-10-11 04:26:35 --> Email: sendWithMail throwed mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set()
+ERROR - 2023-10-11 04:26:35 --> Error sending email to ishwar.bendre@esds.co.in

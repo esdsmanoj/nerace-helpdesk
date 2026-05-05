@@ -1,0 +1,26 @@
+CRITICAL - 2023-10-16 00:10:31 --> Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\support\hdz\app\Config\Events.php:35)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'Cannot modify h...', 'C:\\xampp\\htdocs...', 11)
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Staff.php(11): header('Access-Control-...')
+#2 C:\xampp\htdocs\support\hdz\framework\Router\Router.php(562): include_once('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\support\hdz\framework\Router\Router.php(170): CodeIgniter\Router\Router->autoRoute('api/staff/getap...')
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(816): CodeIgniter\Router\Router->handle('api/staff/getap...')
+#5 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(385): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+#6 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-10-16 00:10:31 --> Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\support\hdz\app\Config\Events.php:35) in C:\xampp\htdocs\support\hdz\framework\Debug\Exceptions.php:137
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'Cannot modify h...', 'C:\\xampp\\htdocs...', 137)
+#1 C:\xampp\htdocs\support\hdz\framework\Debug\Exceptions.php(137): header('HTTP/1.1 500 In...', true, 500)
+#2 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(ErrorException))
+#3 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-10-16 01:14:04 --> Call to undefined method App\Models\Tickets::last_query
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(243): CodeIgniter\Model->__call('last_query', Array)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}

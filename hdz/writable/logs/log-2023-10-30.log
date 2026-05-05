@@ -1,0 +1,18 @@
+CRITICAL - 2023-10-30 06:43:08 --> Invalid argument supplied for foreach()
+#0 /var/www/html/support/hdz/app/Libraries/Staff.php(359): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /var/www/html/support/hdz/app/Controllers/Staff/Tickets.php(83): App\Libraries\Staff->getDepartments()
+#2 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Staff\Tickets->view()
+#3 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#4 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#5 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-10-30 23:58:32 --> file_get_contents(/var/www/html/support/hdz/writable/attachments/1698728312_982e022e2821698d174f.jpg): failed to open stream: No such file or directory
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /var/www/html/support/hdz/app/Libraries/Emails.php(200): file_get_contents()
+#2 /var/www/html/support/hdz/app/Libraries/Tickets.php(372): App\Libraries\Emails->sendFromTemplate()
+#3 /var/www/html/support/hdz/app/Controllers/Staff/Tickets.php(191): App\Libraries\Tickets->replyTicketNotification()
+#4 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Staff\Tickets->view()
+#5 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#6 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#7 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#8 {main}

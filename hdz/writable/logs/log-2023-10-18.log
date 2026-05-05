@@ -1,0 +1,180 @@
+ERROR - 2023-10-18 07:12:09 --> mysqli_sql_exception: Unknown column 'hdz_ticket.ticket_reolve_date' in 'field list' in /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php(314): mysqli->query()
+#1 /var/www/html/support/hdz/framework/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /var/www/html/support/hdz/framework/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /var/www/html/support/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/html/support/hdz/framework/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /var/www/html/support/hdz/framework/BaseModel.php(583): CodeIgniter\Model->doFindAll()
+#6 /var/www/html/support/hdz/framework/BaseModel.php(1144): CodeIgniter\BaseModel->findAll()
+#7 /var/www/html/support/hdz/app/Controllers/Api/Tickets.php(244): CodeIgniter\BaseModel->paginate()
+#8 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#10 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#11 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-18 07:12:09 --> mysqli_sql_exception: Unknown column 'hdz_ticket.ticket_reolve_date' in 'field list' in /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php(314): mysqli->query()
+#1 /var/www/html/support/hdz/framework/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /var/www/html/support/hdz/framework/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /var/www/html/support/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/html/support/hdz/framework/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /var/www/html/support/hdz/framework/BaseModel.php(583): CodeIgniter\Model->doFindAll()
+#6 /var/www/html/support/hdz/framework/BaseModel.php(1144): CodeIgniter\BaseModel->findAll()
+#7 /var/www/html/support/hdz/app/Controllers/Api/Tickets.php(244): CodeIgniter\BaseModel->paginate()
+#8 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#10 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#11 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-18 07:12:09 --> mysqli_sql_exception: Unknown column 'hdz_ticket.ticket_reolve_date' in 'field list' in /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php(314): mysqli->query()
+#1 /var/www/html/support/hdz/framework/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /var/www/html/support/hdz/framework/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /var/www/html/support/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/html/support/hdz/framework/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /var/www/html/support/hdz/framework/BaseModel.php(583): CodeIgniter\Model->doFindAll()
+#6 /var/www/html/support/hdz/framework/BaseModel.php(1144): CodeIgniter\BaseModel->findAll()
+#7 /var/www/html/support/hdz/app/Controllers/Api/Tickets.php(244): CodeIgniter\BaseModel->paginate()
+#8 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#10 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#11 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-18 07:12:09 --> mysqli_sql_exception: Unknown column 'hdz_ticket.ticket_reolve_date' in 'field list' in /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php(314): mysqli->query()
+#1 /var/www/html/support/hdz/framework/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /var/www/html/support/hdz/framework/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /var/www/html/support/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/html/support/hdz/framework/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /var/www/html/support/hdz/framework/BaseModel.php(583): CodeIgniter\Model->doFindAll()
+#6 /var/www/html/support/hdz/framework/BaseModel.php(1144): CodeIgniter\BaseModel->findAll()
+#7 /var/www/html/support/hdz/app/Controllers/Api/Tickets.php(244): CodeIgniter\BaseModel->paginate()
+#8 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#10 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#11 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-18 07:12:15 --> mysqli_sql_exception: Unknown column 'hdz_ticket.ticket_reolve_date' in 'field list' in /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php(314): mysqli->query()
+#1 /var/www/html/support/hdz/framework/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /var/www/html/support/hdz/framework/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /var/www/html/support/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/html/support/hdz/framework/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /var/www/html/support/hdz/framework/BaseModel.php(583): CodeIgniter\Model->doFindAll()
+#6 /var/www/html/support/hdz/framework/BaseModel.php(1144): CodeIgniter\BaseModel->findAll()
+#7 /var/www/html/support/hdz/app/Controllers/Api/Tickets.php(244): CodeIgniter\BaseModel->paginate()
+#8 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#10 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#11 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-18 07:12:15 --> mysqli_sql_exception: Unknown column 'hdz_ticket.ticket_reolve_date' in 'field list' in /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php(314): mysqli->query()
+#1 /var/www/html/support/hdz/framework/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /var/www/html/support/hdz/framework/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /var/www/html/support/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/html/support/hdz/framework/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /var/www/html/support/hdz/framework/BaseModel.php(583): CodeIgniter\Model->doFindAll()
+#6 /var/www/html/support/hdz/framework/BaseModel.php(1144): CodeIgniter\BaseModel->findAll()
+#7 /var/www/html/support/hdz/app/Controllers/Api/Tickets.php(244): CodeIgniter\BaseModel->paginate()
+#8 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#10 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#11 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-18 07:12:15 --> mysqli_sql_exception: Unknown column 'hdz_ticket.ticket_reolve_date' in 'field list' in /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php(314): mysqli->query()
+#1 /var/www/html/support/hdz/framework/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /var/www/html/support/hdz/framework/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /var/www/html/support/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/html/support/hdz/framework/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /var/www/html/support/hdz/framework/BaseModel.php(583): CodeIgniter\Model->doFindAll()
+#6 /var/www/html/support/hdz/framework/BaseModel.php(1144): CodeIgniter\BaseModel->findAll()
+#7 /var/www/html/support/hdz/app/Controllers/Api/Tickets.php(244): CodeIgniter\BaseModel->paginate()
+#8 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#10 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#11 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-18 07:12:15 --> mysqli_sql_exception: Unknown column 'hdz_ticket.ticket_reolve_date' in 'field list' in /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php(314): mysqli->query()
+#1 /var/www/html/support/hdz/framework/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /var/www/html/support/hdz/framework/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /var/www/html/support/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/html/support/hdz/framework/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /var/www/html/support/hdz/framework/BaseModel.php(583): CodeIgniter\Model->doFindAll()
+#6 /var/www/html/support/hdz/framework/BaseModel.php(1144): CodeIgniter\BaseModel->findAll()
+#7 /var/www/html/support/hdz/app/Controllers/Api/Tickets.php(244): CodeIgniter\BaseModel->paginate()
+#8 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#10 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#11 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-18 07:13:24 --> mysqli_sql_exception: Unknown column 'hdz_ticket.ticket_reopen_date' in 'field list' in /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php(314): mysqli->query()
+#1 /var/www/html/support/hdz/framework/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /var/www/html/support/hdz/framework/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /var/www/html/support/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/html/support/hdz/framework/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /var/www/html/support/hdz/framework/BaseModel.php(583): CodeIgniter\Model->doFindAll()
+#6 /var/www/html/support/hdz/framework/BaseModel.php(1144): CodeIgniter\BaseModel->findAll()
+#7 /var/www/html/support/hdz/app/Controllers/Api/Tickets.php(244): CodeIgniter\BaseModel->paginate()
+#8 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#10 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#11 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-18 07:13:24 --> mysqli_sql_exception: Unknown column 'hdz_ticket.ticket_reopen_date' in 'field list' in /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php(314): mysqli->query()
+#1 /var/www/html/support/hdz/framework/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /var/www/html/support/hdz/framework/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /var/www/html/support/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/html/support/hdz/framework/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /var/www/html/support/hdz/framework/BaseModel.php(583): CodeIgniter\Model->doFindAll()
+#6 /var/www/html/support/hdz/framework/BaseModel.php(1144): CodeIgniter\BaseModel->findAll()
+#7 /var/www/html/support/hdz/app/Controllers/Api/Tickets.php(244): CodeIgniter\BaseModel->paginate()
+#8 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#10 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#11 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-18 07:13:24 --> mysqli_sql_exception: Unknown column 'hdz_ticket.ticket_reopen_date' in 'field list' in /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php(314): mysqli->query()
+#1 /var/www/html/support/hdz/framework/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /var/www/html/support/hdz/framework/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /var/www/html/support/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/html/support/hdz/framework/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /var/www/html/support/hdz/framework/BaseModel.php(583): CodeIgniter\Model->doFindAll()
+#6 /var/www/html/support/hdz/framework/BaseModel.php(1144): CodeIgniter\BaseModel->findAll()
+#7 /var/www/html/support/hdz/app/Controllers/Api/Tickets.php(244): CodeIgniter\BaseModel->paginate()
+#8 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#10 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#11 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-18 07:13:24 --> mysqli_sql_exception: Unknown column 'hdz_ticket.ticket_reopen_date' in 'field list' in /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /var/www/html/support/hdz/framework/Database/MySQLi/Connection.php(314): mysqli->query()
+#1 /var/www/html/support/hdz/framework/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /var/www/html/support/hdz/framework/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /var/www/html/support/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/html/support/hdz/framework/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /var/www/html/support/hdz/framework/BaseModel.php(583): CodeIgniter\Model->doFindAll()
+#6 /var/www/html/support/hdz/framework/BaseModel.php(1144): CodeIgniter\BaseModel->findAll()
+#7 /var/www/html/support/hdz/app/Controllers/Api/Tickets.php(244): CodeIgniter\BaseModel->paginate()
+#8 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#10 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#11 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}

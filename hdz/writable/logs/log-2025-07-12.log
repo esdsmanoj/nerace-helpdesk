@@ -1,0 +1,231 @@
+ERROR - 2025-07-12 14:39:40 --> Error connecting to the database: MySQL server has gone away
+CRITICAL - 2025-07-12 14:39:40 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Filters/UserAuth.php(22): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/Filters/Filters.php(181): App\Filters\UserAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), NULL)
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(403): CodeIgniter\Filters\Filters->run('/', 'before')
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 14:39:44 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 14:39:44 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 14:39:46 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 14:39:46 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 14:39:51 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 14:39:51 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 14:39:53 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 14:39:53 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 14:40:01 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 14:40:01 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 14:40:07 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 14:40:07 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 14:40:10 --> Error connecting to the database: MySQL server has gone away
+CRITICAL - 2025-07-12 14:40:10 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 16:27:57 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 16:27:57 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Filters/UserAuth.php(22): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/Filters/Filters.php(181): App\Filters\UserAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), NULL)
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(403): CodeIgniter\Filters\Filters->run('/', 'before')
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 16:28:04 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 16:28:04 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Filters/UserAuth.php(22): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/Filters/Filters.php(181): App\Filters\UserAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), NULL)
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(403): CodeIgniter\Filters\Filters->run('/', 'before')
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 16:28:05 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 16:28:05 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 16:28:06 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 16:28:06 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 16:28:08 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 16:28:08 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 16:28:11 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 16:28:11 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 16:28:12 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 16:28:12 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 16:28:16 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 16:28:16 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 16:28:17 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 16:28:17 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 16:28:18 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 16:28:18 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 16:28:21 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 16:28:21 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 16:28:23 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 16:28:23 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/BaseController.php(71): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(909): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(969): CodeIgniter\CodeIgniter->createController()
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(349): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2025-07-12 16:28:28 --> Error connecting to the database: Too many connections
+CRITICAL - 2025-07-12 16:28:28 --> Unable to connect to the database.
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseConnection.php(618): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home/nerace/public_html/support.nerace.in/hdz/app/Libraries/Settings.php(20): CodeIgniter\Database\BaseBuilder->get()
+#3 /home/nerace/public_html/support.nerace.in/hdz/app/Filters/UserAuth.php(22): App\Libraries\Settings->config('maintenance')
+#4 /home/nerace/public_html/support.nerace.in/hdz/framework/Filters/Filters.php(181): App\Filters\UserAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), NULL)
+#5 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(403): CodeIgniter\Filters\Filters->run('/', 'before')
+#6 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}

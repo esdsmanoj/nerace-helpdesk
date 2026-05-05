@@ -1,0 +1,247 @@
+CRITICAL - 2023-10-14 03:04:14 --> Undefined variable $ticket
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(418): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 418)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->updateStatus()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-10-14 03:05:12 --> Undefined variable $ticket
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(414): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 414)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->updateStatus()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-10-14 03:07:16 --> Undefined variable $ticket
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(415): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 415)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->updateStatus()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-10-14 03:07:57 --> Undefined variable $ticket
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(415): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 415)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->updateStatus()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-10-14 03:09:05 --> Undefined variable $ticket
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(414): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 414)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->updateStatus()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-10-14 03:09:52 --> Undefined variable $ticket
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(413): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 413)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->updateStatus()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-10-14 03:10:50 --> Undefined variable $ticket
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(413): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 413)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->updateStatus()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2023-10-14 04:19:31 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as `status_count`) AS `status as status_count`
+FROM `hdz_tickets`
+GROUP BY `s...' at line 3 in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1966): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(570): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1140): CodeIgniter\Model->countAllResults(false)
+#6 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(273): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#7 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#11 {main}
+ERROR - 2023-10-14 04:19:31 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as `status_count`) AS `status as status_count`
+FROM `hdz_tickets`
+GROUP BY `s...' at line 1 in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT `status`...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `status`...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `status`...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT `status`...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(583): CodeIgniter\Model->doFindAll(15, 0)
+#6 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1144): CodeIgniter\BaseModel->findAll(15, 0)
+#7 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(273): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#10 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-14 04:19:31 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as `status_count`) AS `status as status_count`
+FROM `hdz_tickets`
+WHERE `hdz_...' at line 3 in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1966): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(570): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1140): CodeIgniter\Model->countAllResults(false)
+#6 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(273): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#7 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#11 {main}
+ERROR - 2023-10-14 04:19:31 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as `status_count`) AS `status as status_count`
+FROM `hdz_tickets`
+WHERE `hdz_...' at line 1 in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT `status`...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `status`...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `status`...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT `status`...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(583): CodeIgniter\Model->doFindAll(15, 0)
+#6 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1144): CodeIgniter\BaseModel->findAll(15, 0)
+#7 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(273): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#10 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-14 04:19:47 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as `status_count`) AS `status as status_count`
+FROM `hdz_tickets`
+GROUP BY `s...' at line 3 in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1966): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(570): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1140): CodeIgniter\Model->countAllResults(false)
+#6 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(273): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#7 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#11 {main}
+ERROR - 2023-10-14 04:19:47 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as `status_count`) AS `status as status_count`
+FROM `hdz_tickets`
+GROUP BY `s...' at line 1 in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT `status`...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `status`...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `status`...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT `status`...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(583): CodeIgniter\Model->doFindAll(15, 0)
+#6 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1144): CodeIgniter\BaseModel->findAll(15, 0)
+#7 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(273): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#10 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-14 04:19:47 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as `status_count`) AS `status as status_count`
+FROM `hdz_tickets`
+GROUP BY `s...' at line 3 in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1966): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(570): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1140): CodeIgniter\Model->countAllResults(false)
+#6 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(273): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#7 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#11 {main}
+ERROR - 2023-10-14 04:19:47 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as `status_count`) AS `status as status_count`
+FROM `hdz_tickets`
+GROUP BY `s...' at line 1 in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT `status`...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `status`...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `status`...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT `status`...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(583): CodeIgniter\Model->doFindAll(15, 0)
+#6 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1144): CodeIgniter\BaseModel->findAll(15, 0)
+#7 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(273): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#10 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-14 04:19:47 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as `status_count`) AS `status as status_count`
+FROM `hdz_tickets`
+WHERE `hdz_...' at line 3 in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1966): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(570): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1140): CodeIgniter\Model->countAllResults(false)
+#6 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(273): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#7 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#11 {main}
+ERROR - 2023-10-14 04:19:47 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as `status_count`) AS `status as status_count`
+FROM `hdz_tickets`
+WHERE `hdz_...' at line 1 in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT `status`...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `status`...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `status`...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT `status`...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(583): CodeIgniter\Model->doFindAll(15, 0)
+#6 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1144): CodeIgniter\BaseModel->findAll(15, 0)
+#7 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(273): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#10 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-14 04:19:47 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as `status_count`) AS `status as status_count`
+FROM `hdz_tickets`
+WHERE `hdz_...' at line 3 in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1966): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(570): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1140): CodeIgniter\Model->countAllResults(false)
+#6 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(273): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#7 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#11 {main}
+ERROR - 2023-10-14 04:19:47 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as `status_count`) AS `status as status_count`
+FROM `hdz_tickets`
+WHERE `hdz_...' at line 1 in C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php:314
+Stack trace:
+#0 C:\xampp\htdocs\support\hdz\framework\Database\MySQLi\Connection.php(314): mysqli->query('SELECT `status`...')
+#1 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `status`...')
+#2 C:\xampp\htdocs\support\hdz\framework\Database\BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `status`...')
+#3 C:\xampp\htdocs\support\hdz\framework\Database\BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT `status`...', Array, false)
+#4 C:\xampp\htdocs\support\hdz\framework\Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(583): CodeIgniter\Model->doFindAll(15, 0)
+#6 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1144): CodeIgniter\BaseModel->findAll(15, 0)
+#7 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(273): CodeIgniter\BaseModel->paginate(15, 'default', 1)
+#8 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->getTicket()
+#9 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#10 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#12 {main}

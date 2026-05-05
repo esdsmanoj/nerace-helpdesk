@@ -1,0 +1,12 @@
+CRITICAL - 2023-10-31 00:04:41 --> file_get_contents(/var/www/html/support/hdz/writable/attachments/1698728681_d4f759a7b431cd53cd6a.jpg): failed to open stream: No such file or directory
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /var/www/html/support/hdz/app/Libraries/Emails.php(200): file_get_contents()
+#2 /var/www/html/support/hdz/app/Libraries/Tickets.php(372): App\Libraries\Emails->sendFromTemplate()
+#3 /var/www/html/support/hdz/app/Controllers/Staff/Tickets.php(191): App\Libraries\Tickets->replyTicketNotification()
+#4 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Staff\Tickets->view()
+#5 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#6 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#7 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-10-31 02:09:25 --> Error sending email to null
+ERROR - 2023-10-31 04:21:25 --> Error sending email to ishwar.bendre@esds.co.in

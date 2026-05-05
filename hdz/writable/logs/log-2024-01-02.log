@@ -1,0 +1,25 @@
+CRITICAL - 2024-01-02 15:43:26 --> Invalid argument supplied for foreach()
+#0 /var/www/html/support/hdz/app/Libraries/Staff.php(359): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /var/www/html/support/hdz/app/Controllers/Staff/Tickets.php(85): App\Libraries\Staff->getDepartments()
+#2 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Staff\Tickets->view()
+#3 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#4 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#5 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+ERROR - 2024-01-02 15:53:20 --> Error sending email to null
+CRITICAL - 2024-01-02 15:56:32 --> Invalid argument supplied for foreach()
+#0 /var/www/html/support/hdz/app/Libraries/Staff.php(359): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /var/www/html/support/hdz/app/Libraries/Tickets.php(623): App\Libraries\Staff->getDepartments()
+#2 /var/www/html/support/hdz/app/Controllers/Staff/Tickets.php(66): App\Libraries\Tickets->staffTickets()
+#3 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Staff\Tickets->manage()
+#4 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#5 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#6 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2024-01-02 16:31:57 --> Error sending email to null
+ERROR - 2024-01-02 06:52:30 --> Session: Unable to write data.
+ERROR - 2024-01-02 06:52:30 --> Session: Unable to write data.
+ERROR - 2024-01-02 06:52:47 --> Session: Unable to write data.
+ERROR - 2024-01-02 06:52:47 --> Session: Unable to write data.
+ERROR - 2024-01-02 06:52:59 --> Session: Unable to write data.
+ERROR - 2024-01-02 06:53:06 --> Session: Unable to write data.

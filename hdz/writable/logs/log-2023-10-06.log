@@ -1,0 +1,27 @@
+CRITICAL - 2023-10-06 04:24:39 --> preg_match(): Compilation failed: quantifier does not follow a repeatable item at offset 1
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'preg_match(): C...', 'C:\\xampp\\htdocs...', 409)
+#1 C:\xampp\htdocs\support\hdz\framework\Router\Router.php(409): preg_match('#^*$#u', 'api/tickets/get...', Array)
+#2 C:\xampp\htdocs\support\hdz\framework\Router\Router.php(152): CodeIgniter\Router\Router->checkRoutes('api/tickets/get...')
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(816): CodeIgniter\Router\Router->handle('api/tickets/get...')
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(385): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+#5 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2023-10-06 04:24:46 --> preg_match(): Compilation failed: quantifier does not follow a repeatable item at offset 1
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'preg_match(): C...', 'C:\\xampp\\htdocs...', 409)
+#1 C:\xampp\htdocs\support\hdz\framework\Router\Router.php(409): preg_match('#^*$#u', 'api/tickets/get...', Array)
+#2 C:\xampp\htdocs\support\hdz\framework\Router\Router.php(152): CodeIgniter\Router\Router->checkRoutes('api/tickets/get...')
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(816): CodeIgniter\Router\Router->handle('api/tickets/get...')
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(385): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+#5 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2023-10-06 04:24:46 --> preg_match(): Compilation failed: quantifier does not follow a repeatable item at offset 1
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'preg_match(): C...', 'C:\\xampp\\htdocs...', 409)
+#1 C:\xampp\htdocs\support\hdz\framework\Router\Router.php(409): preg_match('#^*$#u', 'api/tickets/get...', Array)
+#2 C:\xampp\htdocs\support\hdz\framework\Router\Router.php(152): CodeIgniter\Router\Router->checkRoutes('api/tickets/get...')
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(816): CodeIgniter\Router\Router->handle('api/tickets/get...')
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(385): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+#5 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#7 {main}

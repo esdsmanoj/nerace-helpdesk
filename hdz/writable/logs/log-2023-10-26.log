@@ -1,0 +1,29 @@
+ERROR - 2023-10-26 01:01:17 --> Error sending email to null
+CRITICAL - 2023-10-26 01:33:49 --> Invalid argument supplied for foreach()
+#0 /var/www/html/support/hdz/app/Libraries/Staff.php(359): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /var/www/html/support/hdz/app/Controllers/Staff/Tickets.php(83): App\Libraries\Staff->getDepartments()
+#2 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Staff\Tickets->view()
+#3 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#4 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#5 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+ERROR - 2023-10-26 01:36:03 --> Error sending email to null
+ERROR - 2023-10-26 01:50:07 --> Error sending email to null
+CRITICAL - 2023-10-26 08:10:55 --> Argument 1 passed to CodeIgniter\Validation\FileRules::ext_in() must be of the type string or null, array given, called in /var/www/html/support/hdz/framework/Validation/Validation.php on line 306
+#0 /var/www/html/support/hdz/framework/Validation/Validation.php(306): CodeIgniter\Validation\FileRules->ext_in()
+#1 /var/www/html/support/hdz/framework/Validation/Validation.php(164): CodeIgniter\Validation\Validation->processRules()
+#2 /var/www/html/support/hdz/app/Controllers/Api/Tickets.php(168): CodeIgniter\Validation\Validation->run()
+#3 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Tickets->createTicket()
+#4 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#5 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#6 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2023-10-26 08:20:42 --> Argument 1 passed to CodeIgniter\Validation\FileRules::ext_in() must be of the type string or null, array given, called in /var/www/html/support/hdz/framework/Validation/Validation.php on line 306
+#0 /var/www/html/support/hdz/framework/Validation/Validation.php(306): CodeIgniter\Validation\FileRules->ext_in()
+#1 /var/www/html/support/hdz/framework/Validation/Validation.php(164): CodeIgniter\Validation\Validation->processRules()
+#2 /var/www/html/support/hdz/app/Controllers/Api/Tickets.php(168): CodeIgniter\Validation\Validation->run()
+#3 /var/www/html/support/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Tickets->createTicket()
+#4 /var/www/html/support/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController()
+#5 /var/www/html/support/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest()
+#6 /var/www/html/support/index.php(44): CodeIgniter\CodeIgniter->run()
+#7 {main}

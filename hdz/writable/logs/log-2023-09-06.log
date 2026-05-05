@@ -1,0 +1,268 @@
+CRITICAL - 2023-09-06 00:11:58 --> Undefined property: App\Controllers\Api\Users::$client
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(74): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'C:\\xampp\\htdocs...', 74)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-09-06 00:13:31 --> Undefined property: App\Controllers\Api\Users::$client
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(74): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'C:\\xampp\\htdocs...', 74)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-09-06 00:15:39 --> Undefined property: App\Controllers\Api\Users::$client
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(74): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'C:\\xampp\\htdocs...', 74)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-09-06 00:18:00 --> Undefined property: App\Controllers\Api\Users::$client
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(73): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'C:\\xampp\\htdocs...', 73)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-09-06 00:36:20 --> Undefined property: App\Controllers\Api\Users::$client
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(73): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'C:\\xampp\\htdocs...', 73)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-09-06 00:36:52 --> Undefined property: App\Controllers\Api\Users::$client
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(73): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'C:\\xampp\\htdocs...', 73)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-09-06 00:37:58 --> Undefined property: App\Controllers\Api\Users::$client
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(74): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'C:\\xampp\\htdocs...', 74)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-09-06 00:38:02 --> Undefined property: App\Controllers\Api\Users::$client
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(74): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'C:\\xampp\\htdocs...', 74)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-09-06 00:38:32 --> Undefined property: App\Controllers\Api\Users::$client
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(74): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'C:\\xampp\\htdocs...', 74)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-09-06 00:38:36 --> Undefined property: App\Controllers\Api\Users::$client
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(74): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'C:\\xampp\\htdocs...', 74)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-09-06 00:39:22 --> Undefined property: App\Controllers\Api\Users::$client
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(73): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'C:\\xampp\\htdocs...', 73)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-09-06 00:41:26 --> Undefined property: App\Controllers\Api\Users::$client
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(73): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'C:\\xampp\\htdocs...', 73)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-09-06 00:41:34 --> Undefined property: App\Controllers\Api\Users::$client
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(73): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'C:\\xampp\\htdocs...', 73)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-09-06 00:43:39 --> Undefined property: App\Controllers\Api\Users::$client
+#0 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(73): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'C:\\xampp\\htdocs...', 73)
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-09-06 00:45:17 --> Call to undefined function App\Libraries\set_cookie()
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Client.php(78): App\Libraries\Client->createSession('1', '$2y$10$2pWC0JTb...')
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(83): App\Libraries\Client->login('1', '$2y$10$2pWC0JTb...')
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 00:45:26 --> Call to undefined function App\Libraries\set_cookie()
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Client.php(78): App\Libraries\Client->createSession('1', '$2y$10$2pWC0JTb...')
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(83): App\Libraries\Client->login('1', '$2y$10$2pWC0JTb...')
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 00:45:28 --> Call to undefined function App\Libraries\set_cookie()
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Client.php(78): App\Libraries\Client->createSession('1', '$2y$10$2pWC0JTb...')
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(83): App\Libraries\Client->login('1', '$2y$10$2pWC0JTb...')
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 00:45:55 --> Call to undefined function App\Libraries\set_cookie()
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Client.php(78): App\Libraries\Client->createSession('1', '$2y$10$2pWC0JTb...')
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(83): App\Libraries\Client->login('1', '$2y$10$2pWC0JTb...')
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 00:46:43 --> Call to undefined function App\Libraries\set_cookie()
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Client.php(78): App\Libraries\Client->createSession('1', '$2y$10$2pWC0JTb...')
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(83): App\Libraries\Client->login('1', '$2y$10$2pWC0JTb...')
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 00:53:49 --> Call to undefined function App\Libraries\set_cookie()
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Client.php(78): App\Libraries\Client->createSession('1', '$2y$10$2pWC0JTb...')
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(83): App\Libraries\Client->login('1', '$2y$10$2pWC0JTb...')
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 00:54:55 --> Call to undefined function App\Libraries\set_cookie()
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Client.php(78): App\Libraries\Client->createSession('1', '$2y$10$2pWC0JTb...')
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(83): App\Libraries\Client->login('1', '$2y$10$2pWC0JTb...')
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 01:03:10 --> Call to undefined function App\Libraries\set_cookie()
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Client.php(78): App\Libraries\Client->createSession('1', '$2y$10$2pWC0JTb...')
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(87): App\Libraries\Client->login('1', '$2y$10$2pWC0JTb...')
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 01:05:16 --> Call to undefined function App\Libraries\set_cookie()
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Client.php(78): App\Libraries\Client->createSession('1', '$2y$10$2pWC0JTb...')
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(84): App\Libraries\Client->login('1', '$2y$10$2pWC0JTb...')
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 01:05:30 --> Call to undefined function App\Libraries\set_cookie()
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Client.php(78): App\Libraries\Client->createSession('1', '$2y$10$2pWC0JTb...')
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(84): App\Libraries\Client->login('1', '$2y$10$2pWC0JTb...')
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 01:06:01 --> Call to undefined function App\Libraries\set_cookie()
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Client.php(78): App\Libraries\Client->createSession('1', '$2y$10$2pWC0JTb...')
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(84): App\Libraries\Client->login('1', '$2y$10$2pWC0JTb...')
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 01:06:12 --> Call to undefined function App\Libraries\set_cookie()
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Client.php(78): App\Libraries\Client->createSession('1', '$2y$10$2pWC0JTb...')
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(84): App\Libraries\Client->login('1', '$2y$10$2pWC0JTb...')
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 01:22:01 --> Call to undefined function App\Libraries\set_cookie()
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Client.php(78): App\Libraries\Client->createSession('1', '$2y$10$2pWC0JTb...')
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(85): App\Libraries\Client->login('1', '$2y$10$2pWC0JTb...')
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->login()
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 01:26:32 --> The action you requested is not allowed.
+#0 C:\xampp\htdocs\support\hdz\framework\Security\Security.php(231): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 C:\xampp\htdocs\support\hdz\framework\Filters\CSRF.php(57): CodeIgniter\Security\Security->verify(Object(CodeIgniter\HTTP\IncomingRequest))
+#2 C:\xampp\htdocs\support\hdz\framework\Filters\Filters.php(181): CodeIgniter\Filters\CSRF->before(Object(CodeIgniter\HTTP\IncomingRequest), NULL)
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(403): CodeIgniter\Filters\Filters->run('api/users/log_i...', 'before')
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 01:26:55 --> The action you requested is not allowed.
+#0 C:\xampp\htdocs\support\hdz\framework\Security\Security.php(231): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 C:\xampp\htdocs\support\hdz\framework\Filters\CSRF.php(57): CodeIgniter\Security\Security->verify(Object(CodeIgniter\HTTP\IncomingRequest))
+#2 C:\xampp\htdocs\support\hdz\framework\Filters\Filters.php(181): CodeIgniter\Filters\CSRF->before(Object(CodeIgniter\HTTP\IncomingRequest), NULL)
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(403): CodeIgniter\Filters\Filters->run('api/users/log_i...', 'before')
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 01:28:31 --> The action you requested is not allowed.
+#0 C:\xampp\htdocs\support\hdz\framework\Security\Security.php(231): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 C:\xampp\htdocs\support\hdz\framework\Filters\CSRF.php(57): CodeIgniter\Security\Security->verify(Object(CodeIgniter\HTTP\IncomingRequest))
+#2 C:\xampp\htdocs\support\hdz\framework\Filters\Filters.php(181): CodeIgniter\Filters\CSRF->before(Object(CodeIgniter\HTTP\IncomingRequest), NULL)
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(403): CodeIgniter\Filters\Filters->run('api/users/log_i...', 'before')
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 01:33:37 --> Call to undefined function App\Libraries\set_cookie()
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Client.php(78): App\Libraries\Client->createSession('1', '$2y$10$2pWC0JTb...')
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(84): App\Libraries\Client->login('1', '$2y$10$2pWC0JTb...')
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->loggin()
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 01:38:30 --> Call to undefined function App\Libraries\set_cookie()
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Client.php(78): App\Libraries\Client->createSession('1', '$2y$10$2pWC0JTb...')
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(84): App\Libraries\Client->login('1', '$2y$10$2pWC0JTb...')
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->loggin()
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 01:38:50 --> Call to undefined function App\Libraries\set_cookie()
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Client.php(78): App\Libraries\Client->createSession('1', '$2y$10$2pWC0JTb...')
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(84): App\Libraries\Client->login('1', '$2y$10$2pWC0JTb...')
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->loggin()
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 01:41:41 --> Call to undefined function App\Libraries\set_cookie()
+#0 C:\xampp\htdocs\support\hdz\app\Libraries\Client.php(78): App\Libraries\Client->createSession('1', '$2y$10$2pWC0JTb...')
+#1 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Users.php(84): App\Libraries\Client->login('1', '$2y$10$2pWC0JTb...')
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Users->loggin()
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Users))
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-09-06 01:43:57 --> session_destroy(): Trying to destroy uninitialized session
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'session_destroy...', 'C:\\xampp\\htdocs...', 464)
+#1 C:\xampp\htdocs\support\hdz\framework\Session\Session.php(464): session_destroy()
+#2 C:\xampp\htdocs\support\hdz\app\Libraries\Client.php(65): CodeIgniter\Session\Session->destroy()
+#3 C:\xampp\htdocs\support\hdz\app\Controllers\UserAuth.php(139): App\Libraries\Client->logout()
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\UserAuth->logout()
+#5 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UserAuth))
+#6 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#8 {main}

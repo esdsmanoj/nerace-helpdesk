@@ -1,0 +1,33 @@
+CRITICAL - 2024-01-04 05:19:14 --> Use of undefined constant SITE_URL - assumed 'SITE_URL' (this will throw an Error in a future version of PHP)
+#0 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/Api/Attachments.php(71): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefine...', '/home/nerace/pu...', 71, Array)
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Attachments->getAttachment()
+#2 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Attachments))
+#3 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-01-04 05:19:31 --> Use of undefined constant SITE_URL - assumed 'SITE_URL' (this will throw an Error in a future version of PHP)
+#0 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/Api/Attachments.php(71): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefine...', '/home/nerace/pu...', 71, Array)
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Attachments->getAttachment()
+#2 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Attachments))
+#3 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-01-04 05:19:33 --> Use of undefined constant SITE_URL - assumed 'SITE_URL' (this will throw an Error in a future version of PHP)
+#0 /home/nerace/public_html/support.nerace.in/hdz/app/Controllers/Api/Attachments.php(71): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefine...', '/home/nerace/pu...', 71, Array)
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Attachments->getAttachment()
+#2 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Attachments))
+#3 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-01-04 05:26:23 --> Class 'App\Controllers\Api\Helpdesk' not found
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Attachments->getAttachment()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Attachments))
+#2 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2024-01-04 05:26:24 --> Class 'App\Controllers\Api\Helpdesk' not found
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(936): App\Controllers\Api\Attachments->getAttachment()
+#1 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Attachments))
+#2 /home/nerace/public_html/support.nerace.in/hdz/framework/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 /home/nerace/public_html/support.nerace.in/index.php(45): CodeIgniter\CodeIgniter->run()
+#4 {main}

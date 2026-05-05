@@ -1,0 +1,43 @@
+CRITICAL - 2023-10-10 08:13:12 --> Call to a member function protect() on null
+#0 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->createTicket()
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-10-10 08:14:51 --> Call to a member function protect() on null
+#0 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->createTicket()
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-10-10 08:15:22 --> Call to a member function update() on null
+#0 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->createTicket()
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-10-10 08:16:49 --> Call to a member function update() on null
+#0 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->createTicket()
+#1 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#2 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-10-10 08:19:36 --> Allowed fields must be specified for model: App\Models\TicketsMessage
+#0 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(1202): CodeIgniter\Database\Exceptions\DataException::forInvalidAllowedFields('App\\Models\\Tick...')
+#1 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(874): CodeIgniter\BaseModel->doProtectFields(Array)
+#2 C:\xampp\htdocs\support\hdz\framework\Model.php(737): CodeIgniter\BaseModel->update(Array, Array)
+#3 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(183): CodeIgniter\Model->update('16')
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->createTicket()
+#5 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#6 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-10-10 08:20:22 --> CodeIgniter\BaseModel::transformDataToArray(): Return value must be of type array, string returned
+#0 C:\xampp\htdocs\support\hdz\framework\BaseModel.php(864): CodeIgniter\BaseModel->transformDataToArray('16', 'update')
+#1 C:\xampp\htdocs\support\hdz\framework\Model.php(737): CodeIgniter\BaseModel->update(Array, '16')
+#2 C:\xampp\htdocs\support\hdz\app\Controllers\Api\Tickets.php(183): CodeIgniter\Model->update(Array, '16')
+#3 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(936): App\Controllers\Api\Tickets->createTicket()
+#4 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Tickets))
+#5 C:\xampp\htdocs\support\hdz\framework\CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\support\index.php(44): CodeIgniter\CodeIgniter->run()
+#7 {main}

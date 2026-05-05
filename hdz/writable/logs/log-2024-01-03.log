@@ -1,0 +1,28 @@
+CRITICAL - 2024-01-03 13:03:13 --> Call to undefined function CodeIgniter\locale_set_default()
+#0 /home/advancingnorthea/public_html/nerace/support/hdz/framework/bootstrap.php(162): CodeIgniter\CodeIgniter->initialize()
+#1 /home/advancingnorthea/public_html/nerace/support/index.php(38): require('/home/advancing...')
+#2 {main}
+CRITICAL - 2024-01-03 13:03:17 --> Call to undefined function CodeIgniter\locale_set_default()
+#0 /home/advancingnorthea/public_html/nerace/support/hdz/framework/bootstrap.php(162): CodeIgniter\CodeIgniter->initialize()
+#1 /home/advancingnorthea/public_html/nerace/support/index.php(38): require('/home/advancing...')
+#2 {main}
+CRITICAL - 2024-01-03 13:03:18 --> Call to undefined function CodeIgniter\locale_set_default()
+#0 /home/advancingnorthea/public_html/nerace/support/hdz/framework/bootstrap.php(162): CodeIgniter\CodeIgniter->initialize()
+#1 /home/advancingnorthea/public_html/nerace/support/index.php(38): require('/home/advancing...')
+#2 {main}
+CRITICAL - 2024-01-03 13:03:18 --> Call to undefined function CodeIgniter\locale_set_default()
+#0 /home/advancingnorthea/public_html/nerace/support/hdz/framework/bootstrap.php(162): CodeIgniter\CodeIgniter->initialize()
+#1 /home/advancingnorthea/public_html/nerace/support/index.php(38): require('/home/advancing...')
+#2 {main}
+CRITICAL - 2024-01-03 13:03:19 --> Call to undefined function CodeIgniter\locale_set_default()
+#0 /home/advancingnorthea/public_html/nerace/support/hdz/framework/bootstrap.php(162): CodeIgniter\CodeIgniter->initialize()
+#1 /home/advancingnorthea/public_html/nerace/support/index.php(38): require('/home/advancing...')
+#2 {main}
+CRITICAL - 2024-01-03 14:24:20 --> Call to undefined function CodeIgniter\locale_set_default()
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/bootstrap.php(162): CodeIgniter\CodeIgniter->initialize()
+#1 /home/nerace/public_html/support.nerace.in/index.php(38): require('/home/nerace/pu...')
+#2 {main}
+CRITICAL - 2024-01-03 14:25:52 --> Call to undefined function CodeIgniter\locale_set_default()
+#0 /home/nerace/public_html/support.nerace.in/hdz/framework/bootstrap.php(162): CodeIgniter\CodeIgniter->initialize()
+#1 /home/nerace/public_html/support.nerace.in/index.php(38): require('/home/nerace/pu...')
+#2 {main}
